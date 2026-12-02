@@ -1,0 +1,565 @@
+{
+  "name": "Laos",
+  "slug": "laos",
+  "iso2": "LA",
+  "accent": "#CE1126",
+  "capital": "Vientiane",
+  "officialName": "Lao People's Democratic Republic",
+  "tagline": "Vientiane ministry desks under the Lao People's Revolutionary Party",
+  "population": "≈7.7 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Lao"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Health-insurance steps written for the Ministry of Health",
+    "Family-book questions pointed at Home Affairs",
+    "Province and district routing for Vientiane, Luang Prabang, and Savannakhet"
+  ],
+  "priorityServices": [
+    "health",
+    "education-sports",
+    "home-affairs",
+    "public-security",
+    "finance",
+    "agriculture-forestry"
+  ],
+  "nationalFocus": "Sending health-insurance, family-book, and school files to the Vientiane ministry that administers them under the party-led state.",
+  "geo": {
+    "levels": [
+      "Province",
+      "District",
+      "Village"
+    ],
+    "regions": [
+      {
+        "name": "Vientiane Capital",
+        "districts": [
+          {
+            "name": "Chanthabuly",
+            "areas": [
+              "That Dam",
+              "Mixay",
+              "Wat Chan"
+            ]
+          },
+          {
+            "name": "Sisattanak",
+            "areas": [
+              "Dongpalane",
+              "Sisangvone",
+              "Phonthan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Luang Prabang",
+        "districts": [
+          {
+            "name": "Luang Prabang",
+            "areas": [
+              "Ban Xieng Thong",
+              "Ban Vat Nong",
+              "Ban Aphay"
+            ]
+          },
+          {
+            "name": "Xieng Ngeun",
+            "areas": [
+              "Xieng Ngeun",
+              "Ban Phonxay",
+              "Ban Na"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Savannakhet",
+        "districts": [
+          {
+            "name": "Kaysone Phomvihane",
+            "areas": [
+              "Ban Phonxay",
+              "Ban Nonsavang",
+              "That Ing Hang"
+            ]
+          },
+          {
+            "name": "Songkhone",
+            "areas": [
+              "Songkhone",
+              "Ban Lahanam",
+              "Ban Phonsim"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Champasak",
+        "districts": [
+          {
+            "name": "Pakse",
+            "areas": [
+              "Ban Wat Luang",
+              "Ban Thakhek edge",
+              "Ban Phonkung"
+            ]
+          },
+          {
+            "name": "Champasak",
+            "areas": [
+              "Ban Wat Phou",
+              "Ban Muang",
+              "Ban Nongsa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Xieng Khouang",
+        "districts": [
+          {
+            "name": "Pek",
+            "areas": [
+              "Phonsavan",
+              "Ban Na Sala",
+              "Jar site villages"
+            ]
+          },
+          {
+            "name": "Kham",
+            "areas": [
+              "Kham",
+              "Ban Nonghet road",
+              "Ban Xang"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Khammouane",
+        "districts": [
+          {
+            "name": "Thakhek",
+            "areas": [
+              "Ban Thakhek",
+              "Ban Phon Savan",
+              "That Sikhottabong"
+            ]
+          },
+          {
+            "name": "Hinboun",
+            "areas": [
+              "Hinboun",
+              "Ban Nakai",
+              "Ban Nongboua"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "One-party people's republic. The Lao People's Revolutionary Party leads the state. The president and the prime minister head the formal executive.",
+  "executive": "Thongloun Sisoulith is General Secretary of the Lao People's Revolutionary Party and President. Prime Minister Saleumxay Kommasith heads the government. Verified 2 December 2026.",
+  "repoDescription": "Laos citizen desk for Prime Minister Saleumxay Kommasith's government, the Ministry of Health, and the Ministry of Education and Sports in Vientiane.",
+  "sources": [
+    "https://www.laogov.gov.la/",
+    "https://en.wikipedia.org/wiki/Government_of_Laos"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health runs provincial and district hospitals and the health-insurance arrangements for contributing workers.",
+      "services": [
+        {
+          "name": "Health insurance card",
+          "description": "A contributing worker checks the health insurance card Residents of Laos file this with Ministry of Health."
+        },
+        {
+          "name": "District hospital referral",
+          "description": "A health center refers a patient to the provincial hospital Residents of Laos file this with Ministry of Health."
+        },
+        {
+          "name": "Vaccination record",
+          "description": "A clinic records a child's vaccination for the school file Residents of Laos file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Laos, which counter accepts Health insurance card when the applicant lives outside the main city",
+        "A District hospital referral file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Vaccination record after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Health insurance card packet, matching the civil identity record.",
+        "Scan District hospital referral supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Health insurance card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A contributing worker checks the health insurance card Residents of Laos file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Health insurance card form must match the identity document Laos already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Health insurance card at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education-sports",
+      "name": "Ministry of Education and Sports",
+      "icon": "GraduationCap",
+      "description": "Education and Sports runs general education schools and teacher placement Residents of Laos use Ministry of Education and Sports for this work.",
+      "services": [
+        {
+          "name": "School place",
+          "description": "Parents seek a place in a public school Residents of Laos file this with Ministry of Education and Sports."
+        },
+        {
+          "name": "Examination result",
+          "description": "A pupil requests a secondary examination result Residents of Laos file this with Ministry of Education and Sports."
+        },
+        {
+          "name": "Teacher assignment",
+          "description": "A teacher asks which school the assignment names Residents of Laos file this with Ministry of Education and Sports."
+        }
+      ],
+      "commonIssues": [
+        "In Laos, which counter accepts School place when the applicant lives outside the main city",
+        "A Examination result file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Teacher assignment after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the School place packet, matching the civil identity record.",
+        "Scan Examination result supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "School place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a public school Residents of Laos file this with Ministry of Education and Sports."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the School place form must match the identity document Laos already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge School place at Ministry of Education and Sports and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "home-affairs",
+      "name": "Ministry of Home Affairs",
+      "icon": "Landmark",
+      "description": "Home Affairs supervises local administration and the family book used as the civil record.",
+      "services": [
+        {
+          "name": "Family book update",
+          "description": "A household updates the family book after a birth or a move Residents of Laos file this with Ministry of Home Affairs."
+        },
+        {
+          "name": "Village registration",
+          "description": "A village office confirms who is registered there Residents of Laos file this with Ministry of Home Affairs."
+        },
+        {
+          "name": "Civil servant record",
+          "description": "A civil servant asks which home-affairs file holds the personnel record Residents of Laos file this with Ministry of Home Affairs."
+        }
+      ],
+      "commonIssues": [
+        "In Laos, which counter accepts Family book update when the applicant lives outside the main city",
+        "A Village registration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Civil servant record after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Family book update packet, matching the civil identity record.",
+        "Scan Village registration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Family book update",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household updates the family book after a birth or a move Residents of Laos file this with Ministry of Home Affairs."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Family book update form must match the identity document Laos already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Family book update at Ministry of Home Affairs and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "public-security",
+      "name": "Ministry of Public Security",
+      "icon": "Shield",
+      "description": "Public Security issues identity papers and handles police administration Residents of Laos use Ministry of Public Security for this work.",
+      "services": [
+        {
+          "name": "Identity card",
+          "description": "Citizens apply for the identity card Residents of Laos file this with Ministry of Public Security."
+        },
+        {
+          "name": "Household police certificate",
+          "description": "An applicant requests a police certificate Residents of Laos file this with Ministry of Public Security."
+        },
+        {
+          "name": "Lost document report",
+          "description": "A resident reports a lost identity paper at the security office Residents of Laos file this with Ministry of Public Security."
+        }
+      ],
+      "commonIssues": [
+        "In Laos, which counter accepts Identity card when the applicant lives outside the main city",
+        "A Household police certificate file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Lost document report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Identity card packet, matching the civil identity record.",
+        "Scan Household police certificate supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Identity card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Citizens apply for the identity card Residents of Laos file this with Ministry of Public Security."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Identity card form must match the identity document Laos already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Identity card at Ministry of Public Security and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance collects taxes and customs duties and pays the budget Residents of Laos use Ministry of Finance for this work.",
+      "services": [
+        {
+          "name": "Tax identification",
+          "description": "A business obtains the tax identification the finance office issues Residents of Laos file this with Ministry of Finance."
+        },
+        {
+          "name": "Annual tax filing",
+          "description": "A business files the annual tax return Residents of Laos file this with Ministry of Finance."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "An importer files a customs declaration at a border post Residents of Laos file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Laos, which counter accepts Tax identification when the applicant lives outside the main city",
+        "A Annual tax filing file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Customs declaration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Tax identification packet, matching the civil identity record.",
+        "Scan Annual tax filing supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Tax identification",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A business obtains the tax identification the finance office issues Residents of Laos file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Tax identification form must match the identity document Laos already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Tax identification at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture-forestry",
+      "name": "Ministry of Agriculture and Forestry",
+      "icon": "Trees",
+      "description": "Agriculture and Forestry registers farmland and forestry use Residents of Laos use Ministry of Agriculture and Forestry for this work.",
+      "services": [
+        {
+          "name": "Land-use certificate for farmland",
+          "description": "A farmer asks about the land-use certificate for a plot Residents of Laos file this with Ministry of Agriculture and Forestry."
+        },
+        {
+          "name": "Livestock vaccination",
+          "description": "A herder brings animals to a ministry vaccination round Residents of Laos file this with Ministry of Agriculture and Forestry."
+        },
+        {
+          "name": "Timber permit query",
+          "description": "A village asks whether a timber movement needs a permit Residents of Laos file this with Ministry of Agriculture and Forestry."
+        }
+      ],
+      "commonIssues": [
+        "In Laos, which counter accepts Land-use certificate for farmland when the applicant lives outside the main city",
+        "A Livestock vaccination file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Timber permit query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Land-use certificate for farmland packet, matching the civil identity record.",
+        "Scan Livestock vaccination supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Land-use certificate for farmland",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farmer asks about the land-use certificate for a plot Residents of Laos file this with Ministry of Agriculture and Forestry."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Land-use certificate for farmland form must match the identity document Laos already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Land-use certificate for farmland at Ministry of Agriculture and Forestry and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "public-works-transport",
+      "name": "Ministry of Public Works and Transport",
+      "icon": "Bus",
+      "description": "Public Works and Transport licenses drivers and vehicles and maintains national roads.",
+      "services": [
+        {
+          "name": "Driving permit",
+          "description": "Drivers apply for or renew a driving permit Residents of Laos file this with Ministry of Public Works and Transport."
+        },
+        {
+          "name": "Vehicle inspection",
+          "description": "Owners present a vehicle for inspection Residents of Laos file this with Ministry of Public Works and Transport."
+        },
+        {
+          "name": "Road damage report",
+          "description": "A district reports a failed national-road section Residents of Laos file this with Ministry of Public Works and Transport."
+        }
+      ],
+      "commonIssues": [
+        "In Laos, which counter accepts Driving permit when the applicant lives outside the main city",
+        "A Vehicle inspection file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Road damage report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Driving permit packet, matching the civil identity record.",
+        "Scan Vehicle inspection supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Driving permit",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Drivers apply for or renew a driving permit Residents of Laos file this with Ministry of Public Works and Transport."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Driving permit form must match the identity document Laos already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Driving permit at Ministry of Public Works and Transport and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour-social-welfare",
+      "name": "Ministry of Labour and Social Welfare",
+      "icon": "HandHeart",
+      "description": "Labour and Social Welfare handles social security for formal workers and labour disputes.",
+      "services": [
+        {
+          "name": "Social security registration",
+          "description": "A formal worker registers with social security Residents of Laos file this with Ministry of Labour and Social Welfare."
+        },
+        {
+          "name": "Work dispute intake",
+          "description": "A worker files a dispute with the labour office Residents of Laos file this with Ministry of Labour and Social Welfare."
+        },
+        {
+          "name": "Benefit claim",
+          "description": "An insured person claims a social-security benefit Residents of Laos file this with Ministry of Labour and Social Welfare."
+        }
+      ],
+      "commonIssues": [
+        "In Laos, which counter accepts Social security registration when the applicant lives outside the main city",
+        "A Work dispute intake file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Benefit claim after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Social security registration packet, matching the civil identity record.",
+        "Scan Work dispute intake supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Social security registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A formal worker registers with social security Residents of Laos file this with Ministry of Labour and Social Welfare."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Social security registration form must match the identity document Laos already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Social security registration at Ministry of Labour and Social Welfare and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
